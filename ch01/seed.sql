@@ -1,0 +1,10 @@
+INSERT INTO instrument VALUES('MW','Mere Water','USD',450,'30/360','2027-12-10');
+INSERT INTO holding VALUES('C1','Alder Domestic','Reserve','L7','MW','400','100','2026-09-10','2026-09-10T16:03Z');
+INSERT INTO variant VALUES('V1','C1','DOM','S2','instant','single','after-tax USD m','2026-09-01','2026-10-01','2026-08-25T09:00Z');
+INSERT INTO price VALUES
+('Q0','MW','close','2026-09-09T16:00Z','2026-09-09T16:04Z','100','clean USD/100'),
+('Q1','MW','close','2026-09-10T16:00Z','2026-09-10T16:08Z','99.50','clean USD/100'),
+('S2a','MW','S2','2026-09-10T16:00Z','2026-09-10T16:09Z','97.50','clean USD/100');
+INSERT INTO mapping VALUES('M1','L7','Alder Domestic','full OCI','2026-06-10','2027-12-11','2026-06-10T09:00Z');
+INSERT INTO tax VALUES('T1','V1','0.25','2026-09-01','2026-10-01','2026-09-01T08:00Z');
+INSERT INTO policy VALUES('L3','V1','5',1,1,'2026-09-01','2026-10-01','2026-08-28T09:00Z');

@@ -1,0 +1,7 @@
+event,clean_usd_m,accrued_usd_m,coupon_cash_usd_m,combined_usd_m,price_oci_after_tax_usd_m,scenario_loss_usd_m
+Sep09,400,4.45,0,404.45,0,
+Sep10,398,4.50,0,402.50,-1.50,
+Sep10_S2,390,4.50,0,394.50,,6
+Dec09,396,8.95,0,404.95,,
+Dec10_flat,396,0,9,405,,
+Dec10_drop,395,0,9,404,,

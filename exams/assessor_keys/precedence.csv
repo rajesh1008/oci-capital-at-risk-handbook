@@ -1,0 +1,9 @@
+case,duty,candidates,selected,loss,level,action,evidence_to_reverse
+morning North,referral,N7,N7,930,1000,quiet,new supported valuation or instruction
+morning Shoal,explanation,S4,S4,880,850,request,new supported valuation or instruction
+S4 plus verified repeat,explanation,S4,S4,880,850,request,proof of different contents
+S4 plus disputed sign,explanation,S4 collision,,880,,hold,authoritative registry resolution
+S4 plus authorised S5,explanation,S4 and S5,S5,880,900,quiet,withdrawal of replacement
+unranked S4 and S5,explanation,S4 and S5,,880,,hold,precedence covering this pair
+noon through 12.02,explanation,S6,S6,,1100,hold,Tern assignment
+noon through 12.05,explanation,S6,S6,1190,1100,request,revised accepted assignment

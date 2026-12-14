@@ -1,0 +1,1 @@
+Seed 1361. EUR losses [549600, 581000, 120600]. Winners ['R1']. Review True.

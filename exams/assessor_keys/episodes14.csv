@@ -1,0 +1,12 @@
+case_id,time_utc,loss_gbp_k,complete,i2_band,i2_action,episode_after,low_streak_after
+BW-01,15:50,270,1,watch,quiet,,0
+BW-02,16:00,300,0,breach,open:E1,E1,0
+BW-03,16:10,300,1,breach,persist:E1,E1,0
+BW-04,16:20,299,1,watch,inside_hold,E1,0
+BW-05,16:30,300,1,breach,persist:E1,E1,0
+BW-06,16:40,299,1,watch,inside_hold,E1,0
+BW-07,16:50,279,1,watch,qualify:1/2,E1,1
+BW-08,17:00,280,1,watch,inside_hold,E1,0
+BW-09,17:10,275,1,watch,qualify:1/2,E1,1
+BW-10,17:20,278,1,watch,clear:E1,,0
+BW-11,17:30,300,1,breach,open:E2,E2,0

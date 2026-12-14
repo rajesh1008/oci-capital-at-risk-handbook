@@ -1,0 +1,9 @@
+case,source,observation,known_at,owner,population,units,method,value,alternative_check,disposition,unresolved,reviewer
+Birch B6,H18 Q18 and capacity confirmation,16 Sep 1600,17 Sep 0820,Birch,own 120,USD m,capped,4.89,5.40 less 0.51,refer inclusive,late arrival,treasurer
+M7,meeting request,unspecified,interview,unverified,new audience,unknown,none,,check recipient mandate,hold,authority and frequency,policy owner
+Foundry,exercise instruction,18 Sep 1600,practice,Foundry,own 80,USD m,capped,3.50,4.30 less 0.80,refer inclusive,extra euro request,duty officer
+North cut,amended challenge,22 Sep 1600,1620,North,own 125,unknown,hold,,retain position,hold,unit and B rule,duty officer
+North revision,restored specification,22 Sep 1600,1625,North,own 125,USD m,20 percent benefit,5,6 less 1,A one incident,B unassessed,duty officer
+Cedar,contract,10 Sep,exercise,holder,one,USD,annual,100,110 then 121,test only,classification,quant reviewer
+Ash,contract,half period,exercise,Alder,400000 blocks,USD,instant loss,1042000,12000 plus 1030000,watch,capital mapping,quant reviewer
+Elm,contract,after coupon,exercise,holder,one,USD,factors,99.30,4.80 plus 94.50,check allocation,single yield inadequate for twist,quant reviewer

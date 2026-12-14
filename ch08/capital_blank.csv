@@ -1,0 +1,6 @@
+case,received_cut_utc,base_cet1,base_rwa,stress_cet1,stress_rwa,decline_bp,surplus_USDm,call,deficit,authority_or_hold
+D1,16:20,600,5000,,,,,,,
+D2,16:30,600,5000,,,,,,,
+D2_without_confirmation,16:30,600,5000,,,,,,,
+K1,16:20,240,2000,,,,,,,
+K2,16:30,240,2000,,,,,,,

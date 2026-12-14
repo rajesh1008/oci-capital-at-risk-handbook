@@ -1,0 +1,7 @@
+entity,as_of_utc,policy,portfolio,output,producer,source,status,scope_owner,unit,missing_evidence
+Birch,2026-09-16T16:00Z,B6,own Pine Canal,G,one,H18Q18,required,controller,USD,
+Birch,2026-09-16T16:00Z,B6,own Pine Canal,O,two,H18Q18,required,controller,USD,
+Birch,2026-09-16T16:00Z,B6,own Pine Canal,S,two,H18Q18,required,controller,USD,
+Birch,2026-09-16T16:00Z,B6,own Pine Canal,F,two,H18Q18,required,controller,USD,
+Birch,2026-09-16T16:00Z,B6,own Pine Canal,R,two,H18Q18,required,controller,USD,
+Birch,,candidate,unconfirmed,M7,,,unknown,policy owner,,recipients frequency authority and effective dates

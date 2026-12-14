@@ -1,0 +1,10 @@
+case,cut_UTC,evidence,decision,duty_owner,due_UTC,observed,missing_or_change
+Alder delayed restart,16:49,A10 and E7,refer,risk officer,16:44,discovered 16:49,proof of call
+Alder backup,16:50,A11 and reply to A10,call backup,risk officer,16:50,A11 accepted 16:58,proof of backup
+Alder cards start 38,16:38,A D B C,finish by each due time,reviewer,16:55,42 45 50 55 planned,setup breaks schedule
+Birch Wednesday,08:20,H17 and Q17,USD 5.02m forecast crossing,treasurer,08:30,review in progress,signature and chair receipt
+Birch Thursday gap,08:24,H18 and Q18 late,checked recovery update,treasurer,08:30,received 08:24,comparison outstanding
+Birch Thursday referral,08:36,H18 and Q18,USD 4.89m crossing,treasurer,08:30,received 08:36,current price unavailable
+Soundings,08:45,signed 08:41,refer local and USD 7.29m combined,group officer,08:45,discussion,capital mapping
+East Ferry original,14:14,F1,notify chair,risk officer,14:12,manager accepted F1,chair notification evidence
+East Ferry revision,14:17,F2,notify chair and call deputy if no F2 acceptance,risk officer,14:11 and after 14:17,F1 acceptance only,chair and deputy evidence

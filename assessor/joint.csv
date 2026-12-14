@@ -1,0 +1,7 @@
+pack,missing,Clay_EUR,Reed_EUR,Span_EUR,largest_complete,certified_max,review,coverage_issue
+P7,none,360000,440000,800000,800000,800000,no,no
+P7,Mill C1,,440000,800000,800000,,unknown,yes
+P8,none,740000,940000,700000,940000,940000,yes,no
+P8,Mill C1,,940000,700000,940000,,yes,yes
+P8,Mill R1,740000,,700000,740000,,unknown,yes
+P8,Orchard all,,,,,,unknown,yes

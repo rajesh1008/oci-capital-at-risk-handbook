@@ -1,0 +1,12 @@
+case,lot,ccy,opening_m,closing_m,cash_m,profit_m,oci_m,direct_retained_m,closing_reserve_m,evidence
+O,Hill,USD,,,,,,,,
+M,Hill,USD,,,,,,,,
+West,K1,USD,,,,,,,,
+West,G1,USD,,,,,,,,
+West,H1,USD,,,,,,,,
+West,T1,USD,,,,,,,,
+Lantern,Cove,AUD,,,,,,,,
+Lantern YES,Dune,AUD,,,,,,,,
+Lantern NO,Dune,AUD,,,,,,,,
+Lantern,Harbour,AUD,,,,,,,,
+Lantern,Inlet,AUD,,,,,,,,

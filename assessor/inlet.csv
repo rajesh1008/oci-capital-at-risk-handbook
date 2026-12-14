@@ -1,0 +1,8 @@
+Gale_removed,gross,eligible,economic,net,benefit,after,capital,fall_bp,held_reason
+none,4800,3000,3600,2200,400,1800,2600,4000/199,none
+scope,4800,,3600,,,,,,scope gap
+H1,4800,3000,3600,,,,,,H1 gap
+S,4800,3000,3600,,,,,,S missing and H7 unreconciled
+T1,4800,3000,3600,2200,,,,,T1 gap
+removal,4800,3000,3600,2200,400,1800,,,removal missing
+denom,4800,3000,3600,2200,400,1800,2600,,denom missing

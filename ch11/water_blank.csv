@@ -1,0 +1,4 @@
+case,month,cumulative_swap_AUD_m,cumulative_item_AUD_m,opening_reserve_AUD_m,closing_reserve_AUD_m,period_oci_AUD_m,period_profit_AUD_m
+Watermill,1,1.2,-1,0,,,
+Watermill,2,1.7,-1.85,,,,
+Watermill,3,1.4,-1.1,,,,

@@ -1,0 +1,13 @@
+AUD_thousands,A_first,A_final,B_first,B_final
+opening_derivative,1200,0,1200,0
+bank_receipt,1200,0,1200,0
+closing_derivative,0,0,0,0
+earned_interest,800,1600,600,1800
+interest_cash,0,2400,0,2400
+closing_interest_claim,800,0,600,0
+opening_reserve,1200,800,1200,900
+to_profit,400,800,300,900
+closing_reserve,800,0,900,0
+profit,1200,2400,900,2700
+oci,-400,-800,-300,-900
+cumulative_cash,1200,3600,1200,3600

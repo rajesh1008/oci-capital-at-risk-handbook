@@ -1,0 +1,15 @@
+case,unit,observation,basis,disposition,missing or reversal
+W90,USD,5399999,exact,below,rounded display inconclusive
+Dock,USD,0,empty signed,excuse,verify custody
+Basin,USD,50000 gain,floor,retain,position remains
+Lock,USD,0,permitted offset,retain,confirm joint state
+Weir missing,USD,unknown,no delivery,chase,both records
+Weir partial,USD,600000,binding,refer,outstanding 4m
+Mill supported,USD m,4.5,joint,below,−45 bp conditional
+Mill signed zero,USD m,6,joint,refer,−60 bp conditional
+W,USD m,76 fair,AFS,−3 earnings −1 OCI,credit authority
+Y,USD m,76 fair,HTM,75 carrying,own allowance
+Z,USD m,76 fair,trading,−4 earnings,activity
+Oak,USD m,−1,CO,refer,security identity
+Rowan,USD m,96,decision,−2.50 incremental earnings,sale assessment
+Larch,USD m,97.40,paired release,−2.60 reserve,signed schedule

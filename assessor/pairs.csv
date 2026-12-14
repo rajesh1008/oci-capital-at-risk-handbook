@@ -1,0 +1,7 @@
+case,branch_or_month,profit_AUD_m,oci_AUD_m,total_AUD_m,closing_cash_flow_reserve_AUD_m
+Stone,eligible,-0.3,-1.5,-1.8,
+Stone,confirmed_absent,4.2,-6,-1.8,
+Stone,unverified,,,,
+Watermill,1,0.2,1,1.2,1
+Watermill,2,-0.2,0.7,0.5,1.7
+Watermill,3,0.3,-0.6,-0.3,1.1

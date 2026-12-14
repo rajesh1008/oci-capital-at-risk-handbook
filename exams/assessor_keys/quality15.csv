@@ -1,0 +1,6 @@
+lot_id,par_usd_k,carrying_usd_k,cut_min,quote_min,bid_ask_bp,vcc_approved,tax_status,link_status,predicted_status,predicted_holds,predicted_owner,predicted_after_tax_k
+HR-1,120000,118500,240,205,4,1,confirmed,n/a,unassessed,stale_quote,Market Data Steward,
+HR-2,80000,78000,240,238,185,0,confirmed,n/a,unassessed,illiquid_instrument,Valuation Control,
+HR-3,100000,99000,240,239,6,1,missing,n/a,unassessed,missing_tax,Tax Controller,
+HR-4,90000,88500,240,239,12,1,confirmed,broken_missing_swap,unassessed,broken_hedge,Hedge Accountant,
+HR-5,110000,108000,240,239,3,1,confirmed,n/a,assessed,,Treasury Risk,3300

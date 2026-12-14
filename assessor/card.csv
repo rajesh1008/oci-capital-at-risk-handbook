@@ -1,0 +1,16 @@
+field,QI4_first,QI4_revised,QI4M_A,QI4M_B
+owner,Queens Inlet,Queens Inlet,Queens Inlet,Queens Inlet
+observation_and_cut,2026-11-18 1500Z through 1509Z,2026-11-18 1500Z through 1515Z,separate complete model A,separate complete model B
+horizon,immediate,immediate,one day,one day
+principal_CAD,80000000,80000000,80000000,80000000
+base_dirty_CAD,80800000,80800000,80800000,80800000
+accrual_rule,frozen 1,frozen 1,frozen 1,frozen 1
+accepted_members,Dusk Drift Frost,Dusk Drift Frost Gale,Dusk Drift Frost Gale,Dusk Drift Frost Gale
+missing_or_rejected,Gale demo rejected,approved Gale admitted,none,none
+weights_and_authority,not used,not used,180 14 5 1 of 200 given,180 14 3 3 of 200 given
+measure_and_sign,max positive loss,max positive loss,lower loss quantile,lower loss quantile
+quantile_convention,NA,NA,inverse .99,inverse .99
+supported_bound_CAD,4400000,4800000,NA,NA
+result_CAD,HOLD,4800000,4400000,4800000
+call_and_exception,CALL and REFER,update CALL,not commissioned,not commissioned
+unresolved,approved Gale,none,no empirical validation,no empirical validation

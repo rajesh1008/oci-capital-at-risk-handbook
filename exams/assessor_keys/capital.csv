@@ -1,0 +1,6 @@
+case,received_cut_utc,base_cet1,base_rwa,stress_cet1,stress_rwa,decline_bp,surplus_USDm,call,deficit,authority_or_hold
+D1,16:20,600,5000,600,5040,200/21,1.248,no,no,B4 N3 R1
+D2,16:30,600,5000,600,5050,1200/101,0.06,yes,no,B4 N3 R2
+D2_without_confirmation,16:30,600,5000,,5050,,,uncertainty,hold,Request N3 reconfirmation
+K1,16:20,240,2000,240,2019,7600/673,0.1428,no,no,K N7 first
+K2,16:30,240,2000,240,2021,25200/2021,-0.0948,yes,yes,K N7 replacement

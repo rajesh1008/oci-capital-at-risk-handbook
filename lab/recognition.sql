@@ -1,0 +1,10 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE required(entity TEXT,lot TEXT,security TEXT NOT NULL,PRIMARY KEY(entity,lot)) STRICT;
+CREATE TABLE position(entity TEXT,lot TEXT,security TEXT NOT NULL,prior INTEGER NOT NULL,mark INTEGER NOT NULL,PRIMARY KEY(entity,lot)) STRICT;
+CREATE TABLE approval(ref TEXT PRIMARY KEY,entity TEXT NOT NULL,lot TEXT NOT NULL,security TEXT NOT NULL,
+ basis TEXT NOT NULL CHECK(basis IN ('AFS','HTM','TRADING')),starts INTEGER NOT NULL,ends INTEGER NOT NULL,
+ known INTEGER NOT NULL,CHECK(ends>starts)) STRICT;
+INSERT INTO required VALUES('US','O17','OAK5'),('US','H22','ASH5'),('US','E31','ELM5');
+INSERT INTO position VALUES('US','E31','ELM5',98,99),('US','H22','ASH5',98,98),('US','O17','OAK5',98,97);
+INSERT INTO approval VALUES('CO','US','O17','OAK5','AFS',-10,60,12),
+ ('CH','US','H22','ASH5','HTM',-10,60,12),('CE','US','E31','ELM5','TRADING',-10,60,12);

@@ -1,0 +1,3 @@
+as_of,principal_m,cost,previous_price,current_price,shock,benefit,limit_m,reference,loss_m,utilisation_pct
+2026-09-09,400,100,,100,,,,,,
+2026-09-10,400,100,=E2,99.50,97.50,0.25,5,=D3,=(I3-F3)*B3/100*(1-G3),=100*J3/H3

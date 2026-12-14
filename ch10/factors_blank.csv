@@ -1,0 +1,4 @@
+case,cut_UTC,Blue_units_m,Red_units_m,opening_USD_each,open_USD_per_GBP,shock_USD_per_GBP,Blue_shock_USD,Red_shock_USD,FX_loss_GBP_m,FX_action,joint_loss_GBP_m,joint_action
+Millrace,12:06,3,2,4,2,2.5,11/3,,,,,
+Millrace,12:10,3,2,4,2,2.5,11/3,9/2,,,,
+Millrace_changed,12:10,3,2,4,2,2.5,11/3,5,,,,

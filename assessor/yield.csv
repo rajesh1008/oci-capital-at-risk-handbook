@@ -1,0 +1,7 @@
+case,basis,amount_used,allowance,signed_room,overage,utilisation_pct,disposition
+ZL1,USD after tax,1902764.68,1900000,-2764.68,2764.68,100.14551,refer
+East,USD strict,12000,0,-12000,12000,undefined zero,refer
+West,USD inclusive,12000,12000,0,0,100,refer
+North,USD unknown,12000,missing,,,unknown,hold authority
+WS,USD strict,12000,12000,0,0,100,below
+joint five parcels,USD inclusive,5900000,6000000,100000,0,98.33333,below

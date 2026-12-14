@@ -1,0 +1,4 @@
+case,cut_UTC,FX_loss_GBP_m,FX_action,joint_loss_GBP_m,joint_action
+Millrace,12:06,2,CALL,,REFER
+Millrace,12:10,2,CALL,2,CALL
+Millrace_changed,12:10,2,CALL,1.6,quiet

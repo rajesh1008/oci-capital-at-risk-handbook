@@ -1,0 +1,8 @@
+case,line,unit,T1,T2,T3,close_change,profit,oci,evidence
+Stone,note_interest,AUD_m,5,5,5,,,,
+Stone,note_principal,AUD_m,0,0,100,,,,
+Stone,swap_paid,AUD_m,-4,-4,-4,,,,
+Stone,swap_received,AUD_m,4,variable,variable,,,,
+Stone,note_full,AUD_m,,,,-6,,,
+Stone,benchmark_component,AUD_m,,,,-4.5,,,
+Stone,derivative,AUD_m,,,,4.2,,,

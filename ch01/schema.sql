@@ -1,0 +1,11 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE instrument(security TEXT PRIMARY KEY, issuer TEXT NOT NULL, currency TEXT NOT NULL, coupon_bp INTEGER, day_basis TEXT, maturity TEXT);
+CREATE TABLE holding(snapshot TEXT PRIMARY KEY, legal_owner TEXT NOT NULL, book_id TEXT NOT NULL, lot TEXT NOT NULL, security TEXT REFERENCES instrument, face_m TEXT, cost TEXT, as_of TEXT, known_at TEXT);
+CREATE TABLE variant(id TEXT PRIMARY KEY, snapshot TEXT REFERENCES holding, jurisdiction TEXT, scenario_id TEXT, shock_horizon TEXT, offset_mode TEXT, denominator TEXT, valid_from TEXT, valid_to TEXT, known_at TEXT);
+CREATE TABLE price(source TEXT PRIMARY KEY, security TEXT REFERENCES instrument, kind TEXT, observed_at TEXT, known_at TEXT, quote TEXT, units TEXT);
+CREATE TABLE mapping(map_id TEXT PRIMARY KEY, lot TEXT, legal_owner TEXT, recognition_basis TEXT, valid_from TEXT, valid_to TEXT, known_at TEXT);
+CREATE TABLE tax(tax_basis TEXT PRIMARY KEY, variant_id TEXT REFERENCES variant, benefit TEXT, valid_from TEXT, valid_to TEXT, known_at TEXT);
+CREATE TABLE policy(limit_version TEXT PRIMARY KEY, variant_id TEXT REFERENCES variant, limit_m TEXT, inclusive INTEGER CHECK(inclusive IN (0,1)), approved INTEGER, valid_from TEXT, valid_to TEXT, known_at TEXT);
+CREATE TABLE waiver(ref TEXT PRIMARY KEY, variant_id TEXT REFERENCES variant, effective TEXT, exception_expiry TEXT, known_at TEXT);
+CREATE TABLE incident(id TEXT PRIMARY KEY, draft TEXT NOT NULL);
+CREATE TABLE receipt(event TEXT PRIMARY KEY, incident_id TEXT REFERENCES incident);
